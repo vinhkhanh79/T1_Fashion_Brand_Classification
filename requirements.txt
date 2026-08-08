@@ -1,0 +1,11 @@
+# Cài đặt đầy đủ cho toàn bộ project (notebook + demo app)
+torch
+torchvision
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+pillow
+kaggle
+gradio>=4.0

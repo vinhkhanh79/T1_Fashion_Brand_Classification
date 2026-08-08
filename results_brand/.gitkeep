@@ -1,0 +1,4 @@
+Thư mục này chứa kết quả số liệu sau khi chạy notebook 02:
+- brand_results.json
+- brand_classes.json   <- cần file này để app.py hiển thị đúng tên thương hiệu
+Dùng để điền vào Chương 6.2 của báo cáo.

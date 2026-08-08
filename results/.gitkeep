@@ -1,0 +1,4 @@
+Thư mục này chứa kết quả số liệu (JSON/CSV) sau khi chạy notebook 01:
+- fashion_mnist_results.json
+- model_comparison.csv
+Dùng để điền vào Chương 6.1 của báo cáo.

@@ -1,0 +1,4 @@
+Thư mục này chứa trọng số mô hình (.pt) sau khi chạy notebook:
+- mini_resnet.pt      <- từ notebook 01 (mô hình loại trang phục)
+- brand_resnet50.pt   <- từ notebook 02 (mô hình thương hiệu)
+Cần các file này để app.py chạy được.

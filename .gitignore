@@ -1,0 +1,11 @@
+# Dữ liệu tải về (không đưa vào project nộp bài — quá nặng)
+data/
+fashion_data/
+
+# Trọng số mô hình đã huấn luyện (nặng — sinh ra khi chạy notebook)
+checkpoints/*.pt
+
+# Cache / môi trường
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
